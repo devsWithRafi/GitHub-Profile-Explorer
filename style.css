@@ -1,0 +1,1205 @@
+@import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Comfortaa:wght@300..700&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Exo:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Outfit:wght@100..900&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Comfortaa:wght@300..700&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Exo:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Outfit:wght@100..900&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Comfortaa:wght@300..700&family=Dancing+Script:wght@400..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Exo:ital,wght@0,100..900;1,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Outfit:wght@100..900&family=Permanent+Marker&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --background-color: rgb(24, 20, 32);
+  --input-bg-color: rgba(44, 38, 56, 1);
+  --input-border-color: rgba(188, 147, 255, 0.144);
+  --types-bg-color: rgba(157, 162, 255, 0.24);
+  --username-color: #bba4ff;
+  --gradient-bg-color: linear-gradient(90deg, rgb(135, 61, 231), #c9c9c9);
+  --dark-purple-color: rgb(12, 2, 31);
+  --dark-purple-hoverd-color: rgb(26, 14, 48);
+  --paregraph-text-color: rgb(184, 184, 184);
+  --Quicksand-font: 'Quicksand';
+  --Exo-2-font: 'Exo 2';
+  --Exo-font: 'Exo';
+  --Josefin-Sans-font: 'Josefin Sans';
+}
+::-webkit-scrollbar {
+  width: 0;
+  display: none;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background-color);
+  color: white;
+}
+
+.conteiner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 800px;
+  gap: 20px;
+}
+
+#heroTitle {
+  text-align: center;
+  padding: 40px 0px;
+  background: linear-gradient(90deg, #dd83ad, #c3e1fc);
+  color: transparent;
+  background-clip: text;
+  font-size: 3rem;
+  font-family: var(--Exo-font);
+  & span {
+    background: rgba(205, 143, 255, 0.404);
+    color: rgb(255, 203, 125);
+    font-size: 2.5rem;
+    padding: 2px 25px;
+    border-radius: 1000px;
+  }
+}
+
+.get-data-input {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1000px;
+  overflow: hidden;
+  border: 2px solid var(--input-border-color);
+  color: white;
+  height: 65px;
+  padding: 0px 25px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(45, 29, 77, 0.842);
+}
+#dataInput {
+  background: none;
+  border: 0;
+  outline: 0;
+  width: 100%;
+  height: 100%;
+  padding: 25px 15px;
+  color: white;
+  font-size: 20px;
+  font-family: var(--Exo-font);
+}
+.fa-solid {
+  color: white;
+  position: relative;
+}
+#searchBtn {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  height: 70%;
+  padding: 0px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--types-bg-color);
+  border-radius: 1000px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #9d80cb77, #f7c2e681);
+  font-family: var(--Exo-font);
+  transition: all 0.2s ease;
+}
+#searchBtn:hover {
+  background: linear-gradient(90deg, #9d80cbab, #f7c2e6a4);
+  scale: 1.02;
+}
+
+.github-data-box-main {
+  background: var(--input-bg-color);
+  width: 100%;
+  border-radius: 10px;
+  padding: 35px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(13, 11, 17, 0.726);
+  display: none;
+}
+
+.accountCreationDates {
+  font-size: 10px;
+  letter-spacing: 0.3px;
+  width: 35%;
+  height: 25px;
+  border-radius: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.212);
+  margin-top: 5px;
+  color: rgb(216, 216, 216);
+
+  & span {
+    color: aquamarine;
+  }
+}
+
+.github-data-box {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.user-not-found-box {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+
+  & i {
+    font-size: 2.5rem;
+    color: rgb(255, 101, 101);
+  }
+
+  & p {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: rgb(218, 218, 218);
+    font-family: var(--Exo-font);
+    font-weight: 500;
+  }
+}
+.github-data-box-main.active {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+
+  .user-not-found-box {
+    display: flex;
+  }
+
+  .github-data-box {
+    display: none;
+  }
+  .github-all-repos-conteiner-wrapper {
+    display: none;
+  }
+}
+
+.header-box {
+  display: flex;
+  width: 100%;
+  height: auto;
+  gap: 30px;
+}
+
+.github-image-box {
+  max-width: 180px;
+  max-height: 180px;
+  min-height: 180px;
+  min-width: 180px;
+  overflow: hidden;
+  border-radius: 10px;
+  padding: 3px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  z-index: 2;
+
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+  }
+}
+
+.github-image-box::before {
+  content: '';
+  width: 150%;
+  height: 150%;
+  position: absolute;
+  background: var(--gradient-bg-color);
+  z-index: -1;
+}
+
+.profile-details-box {
+  background: none;
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.github-profile-name-box {
+  position: relative;
+  padding: 0;
+  & h1 {
+    color: white;
+    width: 85%;
+    font-size: 2.5rem;
+    position: relative;
+    font-family: var(--Quicksand-font);
+    word-wrap: break-word;
+  }
+}
+
+#userTypeParent {
+  font-size: 15px;
+  background: var(--types-bg-color);
+  font-family: var(--Exo-font);
+  padding: 7px 17px;
+  border-radius: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: absolute;
+  right: 0;
+  top: 0;
+
+  & span {
+    position: relative;
+    color: aquamarine;
+    background: none;
+    padding: 0px;
+    padding-left: 6px;
+    border-radius: 0;
+    border-left: 1px solid rgba(255, 255, 255, 0.301);
+  }
+}
+
+#github_username,
+#usernameNotFound {
+  color: #bba4ff;
+  letter-spacing: 0.4px;
+  font-size: 16px;
+  font-family: var(--Josefin-Sans-font);
+}
+#github_username {
+  margin-top: 5px;
+}
+
+#profile_bio {
+  color: var(--paregraph-text-color);
+  font-weight: 600;
+  width: 100%;
+  word-wrap: break-word;
+  font-size: 17px;
+  margin-top: 20px;
+  font-family: var(--Exo-2-font);
+}
+
+.profile-follower-details {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: var(--Josefin-Sans-font);
+}
+.follower-count-box {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  border-radius: 1000px;
+  font-weight: 500;
+  font-size: 15px;
+  flex-grow: 1;
+  gap: 10px;
+  position: relative;
+  z-index: 2;
+
+  & span {
+    color: aquamarine;
+  }
+}
+.follower-count-box::before {
+  content: '';
+  width: 150%;
+  height: 150%;
+  position: absolute;
+  background: var(--gradient-bg-color);
+  z-index: -1;
+}
+.follower-count-box::after {
+  content: '';
+  position: absolute;
+  width: 98%;
+  height: 93%;
+  /* background: rgb(31, 31, 31); */
+  background: var(--dark-purple-color);
+  z-index: -1;
+  border-radius: 1000px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.profile-bottom-details {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 10px;
+}
+.profile-bottom-left,
+.profile-bottom-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.country-box,
+.portfolio-box,
+.company-box,
+.email-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0px 20px;
+  height: 45px;
+  background: var(--dark-purple-color);
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: var(--Josefin-Sans-font);
+
+  .portfolio-url-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .indicator {
+    position: absolute;
+    height: 100%;
+    width: 5px;
+    background: rgba(139, 255, 139, 0.774);
+    left: 0;
+  }
+  .indicator.active {
+    background: rgba(255, 139, 139, 0.774);
+  }
+
+  .Portfolio-URL {
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.13);
+    color: rgb(218, 218, 218);
+    padding: 3px 15px;
+    border-radius: 1000px;
+    transition: all 0.2s ease;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: var(--Exo-font);
+  }
+
+  .Portfolio-URL.active {
+    pointer-events: none;
+  }
+
+  .Portfolio-URL:hover {
+    background: rgba(255, 255, 255, 0.13);
+    color: white;
+    scale: 1.05;
+    box-shadow: 0 0 10px rgb(34, 6, 87);
+  }
+
+  & i {
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+  }
+}
+.github-all-repos-conteiner-wrapper {
+  position: relative;
+  width: 100%;
+  /* background: var(--dark-purple-color); */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  border-top: 2px solid rgba(255, 255, 255, 0.151);
+  padding-top: 20px;
+}
+.noRepoFound {
+  display: none;
+}
+.github-all-repos-conteiner-wrapper.active {
+  .noRepoFound {
+    display: block;
+    color: rgb(209, 209, 209);
+    text-align: center;
+    font-family: var(--Exo-font);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    gap: 5px;
+    font-weight: 500;
+    & i {
+      color: rgb(255, 127, 122);
+    }
+  }
+  #prevBtn,
+  #nextBtn {
+    display: none;
+  }
+}
+.github-all-repos-conteiner {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  scroll-snap-type: x mandatory;
+}
+#prevBtn,
+#nextBtn {
+  color: white;
+  width: 40px;
+  height: 40px;
+  background: var(--types-bg-color);
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px var(--types-bg-color);
+  transition: all 0.2s ease;
+}
+#prevBtn:hover,
+#nextBtn:hover {
+  scale: 1.05;
+}
+
+#prevBtn {
+  left: -10px;
+}
+#nextBtn {
+  right: -10px;
+}
+
+.github-repo-box {
+  min-width: 280px;
+  max-width: 280px;
+  height: auto;
+  background: var(--dark-purple-color);
+  overflow: hidden;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-snap-align: start;
+}
+.repo-title-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#repoTitle {
+  font-size: 15px;
+  width: 75%;
+  font-family: var(--Quicksand-font);
+  word-wrap: break-word;
+  overflow: hidden;
+}
+#repoType {
+  position: absolute;
+  background: var(--types-bg-color);
+  top: 0;
+  right: 0;
+  padding: 5px 15px;
+  font-size: 10px;
+  border-radius: 1000px;
+  font-family: var(--Exo-font);
+  letter-spacing: 0.4px;
+}
+#repoDescription {
+  color: var(--paregraph-text-color);
+  font-size: 12px;
+  font-family: var(--Exo-2-font);
+  letter-spacing: 0.2px;
+  font-weight: 500;
+}
+
+.repo-box-bottom {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 8px;
+}
+.language-used {
+  background: var(--types-bg-color);
+  padding: 5px 20px;
+  font-size: 12px;
+  border-radius: 1000px;
+  font-family: var(--Exo-font);
+  letter-spacing: 0.5px;
+}
+.repo-reactions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+}
+.repo-views {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+
+  & i {
+    color: rgb(255, 160, 116);
+    font-size: 12px;
+  }
+
+  & span {
+    font-size: 12px;
+  }
+}
+.repo-reacts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+
+  & i {
+    font-size: 12px;
+    color: rgb(255, 83, 83);
+  }
+  & span {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 834px) {
+  .conteiner {
+    width: 95vw !important;
+  }
+}
+
+@media (max-width: 784px) {
+  .github-image-box {
+    max-width: 140px;
+    max-height: 140px;
+    min-height: 140px;
+    min-width: 140px;
+    padding: 3px;
+  }
+  .profile-follower-details {
+    width: 100%;
+    gap: 20px;
+  }
+  .follower-count-box {
+    height: 40px;
+    font-size: 12px;
+    gap: 10px;
+    z-index: 2;
+  }
+  #userTypeParent {
+    font-size: 12px;
+    padding: 7px 17px;
+    gap: 5px;
+    letter-spacing: 0.5px;
+
+    & span {
+      padding: 0px;
+      padding-left: 6px;
+    }
+  }
+
+  .accountCreationDates {
+    font-size: 10px;
+    width: 180px;
+    height: 25px;
+    gap: 5px;
+    margin-top: 5px;
+  }
+  .github-profile-name-box {
+    & h1 {
+      width: 85%;
+      font-size: 2rem;
+    }
+  }
+  #github_username {
+    margin-top: 2px;
+  }
+
+  #profile_bio {
+    width: 100%;
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  .profile-bottom-details {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .profile-bottom-left,
+  .profile-bottom-right {
+    gap: 10px;
+  }
+
+  .country-box,
+  .portfolio-box,
+  .company-box,
+  .email-box {
+    gap: 5px;
+    font-size: 0.85rem;
+    padding: 0px 20px;
+    height: 45px;
+    border-radius: 10px;
+
+    .portfolio-url-box {
+      gap: 10px;
+    }
+    .Portfolio-URL {
+      padding: 3px 15px;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+  }
+
+  .github-repo-box {
+    min-width: 280px;
+    max-width: 280px;
+    padding: 20px;
+    gap: 10px;
+  }
+  #repoTitle {
+    font-size: 14px;
+    width: 75%;
+  }
+  #repoType {
+    padding: 5px 17px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  #repoDescription {
+    font-size: 10px;
+    letter-spacing: 0.2px;
+  }
+  .repo-box-bottom {
+    gap: 8px !important;
+    margin-top: 8px;
+  }
+  .language-used {
+    padding: 5px 20px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  .repo-reactions {
+    gap: 5px;
+    position: relative;
+  }
+  .repo-views {
+    gap: 3px;
+    & i {
+      color: rgb(255, 160, 116);
+      font-size: 10px;
+    }
+
+    & span {
+      font-size: 10px;
+    }
+  }
+  .repo-reacts {
+    gap: 3px;
+
+    & i {
+      font-size: 10px;
+      color: rgb(255, 83, 83);
+    }
+    & span {
+      font-size: 10px;
+    }
+  }
+
+  .get-data-input {
+    height: 50px;
+    padding: 0px 25px;
+  }
+  #dataInput {
+    padding: 25px 15px;
+    color: white;
+    font-size: 15px;
+  }
+  .fa-solid {
+    color: white;
+    position: relative;
+    font-size: 13px;
+  }
+  #searchBtn {
+    right: 6px;
+    height: 70%;
+    padding: 0px 25px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 620px) {
+  #heroTitle {
+    padding: 40px 0px;
+    font-size: 2rem;
+    & span {
+      font-size: 1.5rem;
+      padding: 2px 25px;
+    }
+  }
+  .conteiner {
+    height: 85vh;
+  }
+  .github-data-box-main {
+    width: 100%;
+    padding: 20px;
+    overflow: hidden;
+    overflow-y: auto;
+  }
+  .header-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 30px;
+    margin-top: 0;
+  }
+  .github-image-box {
+    max-width: 140px;
+    max-height: 140px;
+    min-height: 140px;
+    min-width: 140px;
+    padding: 3px;
+  }
+  .profile-follower-details {
+    width: 100%;
+    gap: 20px;
+    /* flex-direction: column; */
+  }
+  .follower-count-box {
+    width: 100%;
+    height: 40px;
+    font-size: 12px;
+    gap: 10px;
+    z-index: 2;
+  }
+  #userTypeParent {
+    font-size: 12px;
+    padding: 7px 17px;
+    gap: 5px;
+    letter-spacing: 0.5px;
+
+    & span {
+      padding: 0px;
+      padding-left: 6px;
+    }
+  }
+
+  .accountCreationDates {
+    font-size: 10px;
+    width: 180px;
+    height: 25px;
+    gap: 5px;
+    margin-top: 5px;
+  }
+  .github-profile-name-box {
+    & h1 {
+      width: 85%;
+      font-size: 2rem;
+    }
+  }
+  #github_username {
+    margin-top: 2px;
+  }
+
+  #profile_bio {
+    width: 100%;
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  .profile-bottom-details {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .profile-bottom-left,
+  .profile-bottom-right {
+    gap: 10px;
+  }
+
+  .country-box,
+  .portfolio-box,
+  .company-box,
+  .email-box {
+    gap: 5px;
+    font-size: 0.85rem;
+    padding: 0px 20px;
+    height: 45px;
+    border-radius: 10px;
+
+    .portfolio-url-box {
+      gap: 10px;
+    }
+    .Portfolio-URL {
+      padding: 3px 15px;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+  }
+
+  .github-repo-box {
+    min-width: 280px;
+    max-width: 280px;
+    padding: 20px;
+    gap: 10px;
+  }
+  #repoTitle {
+    font-size: 14px;
+    width: 75%;
+  }
+  #repoType {
+    padding: 5px 17px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  #repoDescription {
+    font-size: 10px;
+    letter-spacing: 0.2px;
+  }
+  .repo-box-bottom {
+    gap: 8px !important;
+    margin-top: 8px;
+  }
+  .language-used {
+    padding: 5px 20px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  .repo-reactions {
+    gap: 5px;
+    position: relative;
+  }
+  .repo-views {
+    gap: 3px;
+    & i {
+      color: rgb(255, 160, 116);
+      font-size: 10px;
+    }
+
+    & span {
+      font-size: 10px;
+    }
+  }
+  .repo-reacts {
+    gap: 3px;
+
+    & i {
+      font-size: 10px;
+      color: rgb(255, 83, 83);
+    }
+    & span {
+      font-size: 10px;
+    }
+  }
+
+  .get-data-input {
+    height: 50px;
+    padding: 0px 25px;
+  }
+  #dataInput {
+    padding: 25px 15px;
+    color: white;
+    font-size: 15px;
+  }
+  .fa-solid {
+    color: white;
+    position: relative;
+    font-size: 13px;
+  }
+  #searchBtn {
+    right: 6px;
+    height: 70%;
+    padding: 0px 25px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 544px) {
+  .github-data-box-main {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    overflow: hidden;
+    overflow-y: auto;
+  }
+  .github-data-box {
+    height: auto;
+  }
+  .header-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 30px;
+    margin-top: 0;
+  }
+  .github-image-box {
+    max-width: 140px;
+    max-height: 140px;
+    min-height: 140px;
+    min-width: 140px;
+    padding: 3px;
+  }
+  .profile-follower-details {
+    width: 100%;
+    gap: 10px;
+    flex-direction: column;
+  }
+  .follower-count-box {
+    width: 100%;
+    height: 40px;
+    font-size: 12px;
+    gap: 10px;
+    z-index: 2;
+  }
+  #userTypeParent {
+    font-size: 12px;
+    padding: 7px 17px;
+    gap: 5px;
+    letter-spacing: 0.5px;
+
+    & span {
+      padding: 0px;
+      padding-left: 6px;
+    }
+  }
+
+  .accountCreationDates {
+    font-size: 10px;
+    width: 180px;
+    height: 25px;
+    gap: 5px;
+    margin-top: 5px;
+  }
+  .github-profile-name-box {
+    & h1 {
+      width: 85%;
+      font-size: 2rem;
+    }
+  }
+  #github_username {
+    margin-top: 2px;
+  }
+
+  #profile_bio {
+    width: 100%;
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  .profile-bottom-details {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .profile-bottom-left,
+  .profile-bottom-right {
+    gap: 10px;
+    width: 100%;
+  }
+
+  .country-box,
+  .portfolio-box,
+  .company-box,
+  .email-box {
+    width: 100%;
+    gap: 5px;
+    font-size: 0.85rem;
+    padding: 0px 20px;
+    height: 45px;
+    border-radius: 10px;
+
+    .portfolio-url-box {
+      gap: 10px;
+    }
+    .Portfolio-URL {
+      padding: 3px 15px;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+  }
+
+  .github-repo-box {
+    min-width: 280px;
+    max-width: 280px;
+    padding: 20px;
+    gap: 10px;
+  }
+  #repoTitle {
+    font-size: 14px;
+    width: 75%;
+  }
+  #repoType {
+    padding: 5px 17px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  #repoDescription {
+    font-size: 10px;
+    letter-spacing: 0.2px;
+  }
+  .repo-box-bottom {
+    gap: 8px !important;
+    margin-top: 8px;
+  }
+  .language-used {
+    padding: 5px 20px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  .repo-reactions {
+    gap: 5px;
+    position: relative;
+  }
+  .repo-views {
+    gap: 3px;
+    & i {
+      color: rgb(255, 160, 116);
+      font-size: 10px;
+    }
+
+    & span {
+      font-size: 10px;
+    }
+  }
+  .repo-reacts {
+    gap: 3px;
+
+    & i {
+      font-size: 10px;
+      color: rgb(255, 83, 83);
+    }
+    & span {
+      font-size: 10px;
+    }
+  }
+
+  .get-data-input {
+    min-height: 50px;
+    padding: 0px 25px;
+  }
+  #dataInput {
+    padding: 25px 15px;
+    color: white;
+    font-size: 15px;
+  }
+  .fa-solid {
+    color: white;
+    position: relative;
+    font-size: 13px;
+  }
+  #searchBtn {
+    right: 6px;
+    height: 70%;
+    padding: 0px 25px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 464px) {
+  #heroTitle {
+    padding: 30px 0px;
+    font-size: 1.5rem;
+    & span {
+      font-size: 1rem;
+      padding: 2px 15px !important;
+    }
+  }
+  .header-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 30px;
+    margin-top: 0;
+  }
+  .github-image-box {
+    max-width: 90%;
+    max-height: 90%;
+    min-height: 90%;
+    min-width: 90%;
+    padding: 5px;
+    margin: 0 auto;
+    margin-top: 20px;
+  }
+  .github-profile-name-box {
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    & h1 {
+      width: 100%;
+      font-size: 2rem;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+  }
+  #userTypeParent {
+    position: relative;
+    width: 100%;
+  }
+  #github_username {
+    margin-top: 10px;
+    text-align: center;
+  }
+  #profile_bio {
+    text-align: center;
+  }
+  .accountCreationDates {
+    width: 100%;
+  }
+}

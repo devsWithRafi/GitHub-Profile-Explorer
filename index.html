@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Account Viewer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="conteiner">
+        <h1 id="heroTitle">Type your GitHub <span>username</span> 
+            and hit <span>Enter</span> to fetch your account information.
+        </h1>
+
+        <!-- -------------- github data box ----------------- -->
+        <div class="github-data-box-main">
+
+            <!-- ----------------- Github username not found alert ----------------- -->
+            <div class="user-not-found-box">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <p id="userNotFound">Username <span id="usernameNotFound"></span> Not Found!</p>
+            </div>
+
+            <!-- ----------------- Github Data Box ----------------- -->
+            <div class="github-data-box">
+                <div class="header-box">
+                    <div class="github-image-box">
+                        <img id="github_profile_image" alt="Profile-Image">
+                    </div>
+                    <div class="profile-details-box">
+                        <div class="github-profile-name-box">
+                            <h1 id="profile_name"></h1>
+                            <div id="userTypeParent">Type<span id="userType">None</span></div>
+                        </div>
+                        <p id="github_username"></p>
+                        <p id="profile_bio"></p>
+                        <p class="accountCreationDates">Account Created: <span id="accountCreationDate">0000-00-00</span></p>
+                    </div>
+                </div>
+
+                <div class="profile-follower-details">
+                    <div class="follower-count-box">Followers: <span id="followers">0</span></div>
+                    <div class="follower-count-box">Following: <span id="following">0</span></div>
+                    <div class="follower-count-box">Repositories: <span id="repositories">0</span></div>
+                </div>
+
+                <div class="profile-bottom-details">
+                    <div class="profile-bottom-left">
+                        <div class="country-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span id="countryName">N/A</span>
+                            <div class="indicator countryIndicator"></div>
+                        </div>
+                        <div class="portfolio-box">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span class="portfolio-url-box">Portfolio <a class="Portfolio-URL" id="PortfolioURL" target="_blank">Visit</a></span>
+                            <div class="indicator portfolioIndicator"></div>
+                        </div>
+                    </div>
+
+                    <div class="profile-bottom-right">
+                        <div class="company-box">
+                            <i class="fa-solid fa-building"></i>
+                            <span id="companyName">N/A</span>
+                            <div class="indicator companyIndicator"></div>
+                        </div>
+                        <div class="email-box">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span id="Email">N/A</span>
+                            <div class="indicator emailIndicator"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ----------------- All github Repos ----------------- -->
+            <div class="github-all-repos-conteiner-wrapper">
+                <div class="noRepoFound">
+                    <i class="fa-solid fa-circle-exclamation"></i>
+                    This user didn't have any Repos
+                </div>
+                <div id="prevBtn"><i class="fa-solid fa-arrow-left"></i></div>
+                <div class="github-all-repos-conteiner"></div>
+                <div id="nextBtn"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+            
+        </div>
+        <!-- ----------- input box ------------- -->
+        <div class="get-data-input">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input id="dataInput" type="text" placeholder="Enter your github username" autocomplete="off">
+            <p id="searchBtn">Search</p>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
